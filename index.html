@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>British Citizenship Test Revision</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>British Citizenship Test (Revision Mode)</h1>
+    <div id="exam-container"></div>
+  </div>
+
+  <script>
+    // Load your JSON file
+    fetch("data.json")
+      .then(response => response.json())
+      .then(examData => {
+        const examContainer = document.getElementById("exam-container");
+
+        examData[0].questions.forEach((q, index) => {
+          // Question wrapper
+          const questionDiv = document.createElement("div");
+          questionDiv.className = "question-block";
+
+          // Question text
+          questionDiv.innerHTML = `
+            <h2 class="question-title">${index + 1}. ${q.question_text}</h2>
+          `;
+
+          // Options container
+          const optionsDiv = document.createElement("div");
+          optionsDiv.className = "options";
+
+          q.options.forEach(option => {
+            const optionDiv = document.createElement("div");
+
+            optionDiv.className = option.is_correct
+              ? "option correct"
+              : "option";
+
+            optionDiv.innerHTML = `<strong>${option.option_id}.</strong> ${option.text}`;
+            optionsDiv.appendChild(optionDiv);
+          });
+
+          questionDiv.appendChild(optionsDiv);
+
+          // Explanation
+          const explanationDiv = document.createElement("div");
+          explanationDiv.className = "explanation";
+          explanationDiv.innerHTML = `
+            <h4>Explanation:</h4>
+            <p>${q.explanation}</p>
+          `;
+
+          questionDiv.appendChild(explanationDiv);
+          examContainer.appendChild(questionDiv);
+        });
+      });
+  </script>
+
+</body>
+</html>

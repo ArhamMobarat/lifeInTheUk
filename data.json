@@ -1,0 +1,591 @@
+[
+  {
+    "exam_id": 1,
+    "title": "British Citizenship Test 1",
+    "questions": [
+      {
+        "question_id": 1,
+        "question_text": "What are two responsibilities that you will have as a British citizen or permanent resident of the UK?",
+        "options": [
+          {
+            "option_id": "A",
+            "text": "To look after the area in which you live and the environment",
+            "is_correct": true
+          },
+          {
+            "option_id": "B",
+            "text": "To look after yourself and your family",
+            "is_correct": true
+          },
+          {
+            "option_id": "C",
+            "text": "To stay in the UK forever"
+          },
+          {
+            "option_id": "D",
+            "text": "To promote work in your local community"
+          }
+        ],
+        "explanation": "If you wish to be a permanent resident or citizen of the UK, you should: look after yourself and your family, look after the area in which you live and the environment, respect and obey the law, respect the rights of others, including their right to their own opinions and treat others with fairness."
+      },
+      {
+        "question_id": 2,
+        "question_text": "Where is Big Ben located?",
+        "options": [
+          {
+            "option_id": "A",
+            "text": "Buckingham Palace"
+          },
+          {
+            "option_id": "B",
+            "text": "The Tower of London"
+          },
+          {
+            "option_id": "C",
+            "text": "Trafalgar Square"
+          },
+          {
+            "option_id": "D",
+            "text": "The Houses of the Parliament",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Big Ben is the nickname for the great bell of the clock at the Houses of Parliament in London."
+      },
+{
+        "question_id": 3,
+        "question_text": "When were men and women given the right to vote at the age of 21?",
+        "options": [
+          {
+            "option_id": "A",
+            "text": "1918"
+          },
+          {
+            "option_id": "B",
+            "text": "1903"
+          },
+          {
+            "option_id": "C",
+            "text": "1928",
+            "is_correct": true
+          },
+          {
+            "option_id": "D",
+            "text": "1923"
+          }
+        ],
+        "explanation": "In 1928, women were given the right to vote at the age of 21, the same as men."
+      },
+{
+        "question_id": 4,
+        "question_text": "Where is the UK geographically located?",
+        "options": [
+          {
+            "option_id": "A",
+            "text": "South west of Europe"
+          },
+          {
+            "option_id": "B",
+            "text": "North east of Europe"
+          },
+          {
+            "option_id": "C",
+            "text": "North west of Europe",
+            "is_correct": true
+          },
+          {
+            "option_id": "D",
+            "text": "South east of Europe"
+          }
+        ],
+        "explanation": "The UK is located in the north west of Europe."
+      },
+{
+        "question_id": 5,
+        "question_text": "Who is the patron Saint of Scotland?",
+        "options": [
+          {
+            "option_id": "A",
+            "text": "St David"
+          },
+          {
+            "option_id": "B",
+            "text": "St Patrick"
+          },
+          {
+            "option_id": "C",
+            "text": "St George"
+          },
+          {
+            "option_id": "D",
+            "text": "St Andrew",
+            "is_correct": true
+          }
+        ],
+        "explanation": "The patron Saint of Scotland is St Andrew"
+      },
+{
+        "question_id": 6,
+        "question_text": "Which two houses fought in the Wars of the Roses?",
+        "options": [
+          {
+            "option_id": "A",
+            "text": "The House of Chester"
+          },
+          {
+            "option_id": "B",
+            "text": "The House of York",
+            "is_correct": true
+          },
+          {
+            "option_id": "C",
+            "text": "The House of Lancaster",
+            "is_correct": true
+          },
+          {
+            "option_id": "D",
+            "text": "The House of Newcastle"
+          }
+        ],
+        "explanation": "The Wars of the Roses were fought between the supporters of two families: the House of Lancaster and the House of York."
+      },
+{
+        "question_id": 7,
+        "question_text": "The Bill of Rights of 1689 confirmed the right to vote for all adult men.",
+        "options": [
+          {
+            "option_id": "A",
+            "text": "True"
+          },
+          {
+            "option_id": "B",
+            "text": "False",
+            "is_correct": true
+          }
+        ],
+        "explanation": "False. The Bill of Rights, 1689, confirmed the rights of Parliament and the limits of the king’s power."
+      },
+{
+        "question_id": 8,
+        "question_text": "What is the Cenotaph?",
+        "options": [
+          {
+            "option_id": "A",
+            "text": "A flower"
+          },
+          {
+            "option_id": "B",
+            "text": "A Christian church"
+          },
+          {
+            "option_id": "C",
+            "text": "A war memorial",
+            "is_correct": true
+          },
+          {
+            "option_id": "D",
+            "text": "A theatre"
+          }
+        ],
+        "explanation": "The Cenotaph is a war memorial and it is the site of the annual Remembrance Day service attended by the King, politicians and foreign ambassadors."
+      },
+{
+        "question_id": 9,
+        "question_text": "Who was the first female Prime Minister of the UK?",
+        "options": [
+          {
+            "option_id": "A",
+            "text": "Mary Stuart"
+          },
+          {
+            "option_id": "B",
+            "text": "Theresa May"
+          },
+          {
+            "option_id": "C",
+            "text": "Margaret Thatcher",
+            "is_correct": true
+          },
+          {
+            "option_id": "D",
+            "text": "Florence Nightingale"
+          }
+        ],
+        "explanation": "Margaret Thatcher was the first woman Prime Minister of the UK."
+      },
+{
+        "question_id": 10,
+        "question_text": "Who chairs the debates at the House of Commons?",
+        "options": [
+          {
+            "option_id": "A",
+            "text": "A bishop"
+          },
+          {
+            "option_id": "B",
+            "text": "The Prime Minister"
+          },
+          {
+            "option_id": "C",
+            "text": "The Speaker",
+            "is_correct": true
+          },
+          {
+            "option_id": "D",
+            "text": "The archbishop of Canterbury"
+          }
+        ],
+        "explanation": "Debates in the House of Commons are chaired by the Speaker."
+      },
+{
+        "question_id": 11,
+        "question_text": "Who was the captain of the English football team that won the World Cup in 1966?",
+        "options": [
+          {
+            "option_id": "A",
+            "text": "Sir Roger Bannister"
+          },
+          {
+            "option_id": "B",
+            "text": "Sir Jackie Stewart"
+          },
+          {
+            "option_id": "C",
+            "text": "Sir Ian Botham"
+          },
+          {
+            "option_id": "D",
+            "text": "Bobby Moore",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Bobby Moore captained the English football team that won the World Cup in 1966."
+      },
+{
+        "question_id": 12,
+        "question_text": "When did the English defeat the Spanish Armada?",
+        "options": [
+          {
+            "option_id": "A",
+            "text": "1466"
+          },
+          {
+            "option_id": "B",
+            "text": "1066"
+          },
+          {
+            "option_id": "C",
+            "text": "1254"
+          },
+          {
+            "option_id": "D",
+            "text": "1588",
+            "is_correct": true
+          }
+        ],
+        "explanation": "In 1588 the English defeated the Spanish Armada."
+      },
+{
+        "question_id": 13,
+        "question_text": "Anyone can make a complaint about the police by writing to the Chief Constable of the police force involved.",
+        "options": [
+          {
+            "option_id": "A",
+            "text": "True",
+            "is_correct": true
+          },
+          {
+            "option_id": "B",
+            "text": "False"
+          }
+        ],
+        "explanation": "This statement is TRUE."
+      },
+{
+        "question_id": 14,
+        "question_text": "What is the minimum age required to serve on a jury?",
+        "options": [
+          {
+            "option_id": "A",
+            "text": "16"
+          },
+          {
+            "option_id": "B",
+            "text": "18",
+            "is_correct": true
+          },
+          {
+            "option_id": "C",
+            "text": "21"
+          },
+          {
+            "option_id": "D",
+            "text": "25"
+          }
+        ],
+        "explanation": "Anyone who is on the electoral register and is aged 18 to 70 can be asked to serve on a jury."
+      },
+{
+        "question_id": 15,
+        "question_text": "How is a jury selected?",
+        "options": [
+          {
+            "option_id": "A",
+            "text": "From the NHS registration system"
+          },
+          {
+            "option_id": "B",
+            "text": "Randomly from the electoral register",
+            "is_correct": true
+          },
+          {
+            "option_id": "C",
+            "text": "Alphabetically from the telephone directory"
+          },
+          {
+            "option_id": "D",
+            "text": "From a postcode selection"
+          }
+        ],
+        "explanation": "As well as getting the right to vote, people on the electoral register are randomly selected to serve on a jury. Anyone who is on the electoral register and is aged 18 to 70 can be asked to do this."
+      },
+{
+        "question_id": 16,
+        "question_text": "What is a bank holiday?",
+        "options": [
+          {
+            "option_id": "A",
+            "text": "A public holiday when banks are open all day"
+          },
+          {
+            "option_id": "B",
+            "text": "A public holiday for people working in banks"
+          },
+          {
+            "option_id": "C",
+            "text": "An additional day off that every worker in the UK is entitled to"
+          },
+          {
+            "option_id": "D",
+            "text": "A public holiday when banks and many other businesses are closed for the day",
+            "is_correct": true
+          }
+        ],
+        "explanation": "There are public holidays each year called bank holidays, when banks and many other businesses are closed for the day."
+      },
+{
+        "question_id": 17,
+        "question_text": "What will you be given to vote before a general election takes place?",
+        "options": [
+          {
+            "option_id": "A",
+            "text": "A ballot slip"
+          },
+          {
+            "option_id": "B",
+            "text": "A poll card",
+            "is_correct": true
+          },
+          {
+            "option_id": "C",
+            "text": "A voting slip"
+          },
+          {
+            "option_id": "D",
+            "text": "A poll tax relief"
+          }
+        ],
+        "explanation": "Before the election you will be sent a poll card."
+      },
+
+
+
+
+      {
+        "question_id": 18,
+        "question_text": "Which of the following statements is correct?",
+        "options": [
+          {
+            "option_id": "A",
+            "text": "Solicitors’ charges are usually based on how much time they spend on a case",
+            "is_correct": true
+          },
+          {
+            "option_id": "B",
+            "text": "Solicitors’ charges are usually based on the nature of a case and its importance"
+          }
+        ],
+        "explanation": "Solicitors’ charges are usually based on how much time they spend of a case."
+      },
+
+
+      {
+        "question_id": 19,
+        "question_text": "By law, which TWO types of media have to give a balanced coverage of all political parties and equal time to rival viewpoints before an election?",
+        "options": [
+          {
+            "option_id": "A",
+            "text": "Television",
+            "is_correct": true
+          },
+          {
+            "option_id": "B",
+            "text": "Internet"
+          },
+          {
+            "option_id": "C",
+            "text": "Newspapers"
+          },
+          {
+            "option_id": "D",
+            "text": "Radio",
+            "is_correct": true
+          }
+        ],
+        "explanation": "By law, radio and television coverage of the political parties must be balanced and so equal time has to be given to rival viewpoints."
+      },
+
+
+
+      {
+        "question_id": 20,
+        "question_text": "Which of the following territories is a Crown dependency but is NOT part of the UK?",
+        "options": [
+          {
+            "option_id": "A",
+            "text": "Northern Ireland"
+          },
+          {
+            "option_id": "B",
+            "text": "Wales"
+          },
+          {
+            "option_id": "C",
+            "text": "The Channel Islands",
+            "is_correct": true
+          },
+          {
+            "option_id": "D",
+            "text": "Scotland"
+          }
+        ],
+        "explanation": "The Channel Islands is a British overseas territory linked to the UK, but it is not part of it."
+      },
+
+
+
+
+      {
+        "question_id": 21,
+        "question_text": "What did Sir Frank Whittle invent in the 1930s?",
+        "options": [
+          {
+            "option_id": "A",
+            "text": "Radar"
+          },
+          {
+            "option_id": "B",
+            "text": "Hovercraft"
+          },
+          {
+            "option_id": "C",
+            "text": "Jet engine",
+            "is_correct": true
+          },
+          {
+            "option_id": "D",
+            "text": "Ballpoint pen"
+          }
+        ],
+        "explanation": "The jet engine was developed in Britain in the 1930s by Sir Frank Whittle."
+      },
+
+
+
+
+      {
+        "question_id": 22,
+        "question_text": "Who wrote ‘The Daffodils’?",
+        "options": [
+          {
+            "option_id": "A",
+            "text": "William Blake"
+          },
+          {
+            "option_id": "B",
+            "text": "Robert Browning"
+          },
+          {
+            "option_id": "C",
+            "text": "Lord Byron"
+          },
+          {
+            "option_id": "D",
+            "text": "William Wordsworth",
+            "is_correct": true
+          }
+        ],
+        "explanation": "The British poet William Wordsworth wrote ‘The Daffodils’."
+      },
+
+
+
+      {
+        "question_id": 23,
+        "question_text": "Who was given the title of Lord Protector?",
+        "options": [
+          {
+            "option_id": "A",
+            "text": "Charles I"
+          },
+          {
+            "option_id": "B",
+            "text": "Charles II"
+          },
+          {
+            "option_id": "C",
+            "text": "Winston Churchill"
+          },
+          {
+            "option_id": "D",
+            "text": "Oliver Cromwell",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Oliver Cromwell was given the title of Lord Protector and ruled until his death in 1658."
+      },
+
+
+
+
+
+      {
+        "question_id": 24,
+        "question_text": "What are the 40 days before Easter called?",
+        "options": [
+          {
+            "option_id": "A",
+            "text": "Diwali"
+          },
+          {
+            "option_id": "B",
+            "text": "Lent",
+            "is_correct": true
+          },
+          {
+            "option_id": "C",
+            "text": "Hannukah"
+          },
+          {
+            "option_id": "D",
+            "text": "Vaisakhi"
+          }
+        ],
+        "explanation": "The 40 days before Easter are known as Lent."
+      }
+
+
+    ]
+  }
+  
+]
